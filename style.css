@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #121212;
+  color: #fff;
+  margin: 0;
+  padding: 40px;
+  text-align: center;
+}
+
+.container {
+  max-width: 420px;
+  margin: auto;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+/* TOKEN */
+.token {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: radial-gradient(circle at top, #ffd36a, #b8860b);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 30px auto;
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.6);
+}
+
+.token span {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #222;
+}
+
+/* ANIMAÇÃO */
+@keyframes spinToken {
+  from { transform: rotate(0deg) scale(1); }
+  to   { transform: rotate(720deg) scale(1.1); }
+}
+
+.token.spin {
+  animation: spinToken 0.8s ease;
+}
+
+/* BOTÕES */
+.dice-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+button {
+  padding: 12px;
+  font-size: 1rem;
+  background: #1f1f1f;
+  color: #fff;
+  border: 1px solid #555;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #333;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 1.3rem;
+}

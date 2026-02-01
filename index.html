@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>RPG Dice Roller</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121212">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🎲 RPG Dice Roller</h1>
+
+  <!-- Token -->
+  <div class="token" id="token">
+    <span id="tokenValue">?</span>
+  </div>
+
+  <!-- Botões -->
+  <div class="dice-grid">
+    <button onclick="rollSingle(4)">D4</button>
+    <button onclick="rollSingle(6)">D6</button>
+    <button onclick="rollSingle(8)">D8</button>
+    <button onclick="rollSingle(10)">D10</button>
+    <button onclick="rollSingle(12)">D12</button>
+    <button onclick="rollSingle(20)">D20</button>
+  </div>
+
+  <div id="result"></div>
+</div>
+
+<!-- Sons -->
+<audio id="soundNormal" src="https://assets.mixkit.co/active_storage/sfx/2018/2018-preview.mp3"></audio>
+<audio id="soundCrit" src="https://assets.mixkit.co/active_storage/sfx/270/270-preview.mp3"></audio>
+<audio id="soundFail" src="https://assets.mixkit.co/active_storage/sfx/950/950-preview.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
